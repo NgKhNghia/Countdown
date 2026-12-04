@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --icon=hourglass.ico --add-data "hourglass.ico;." countdown.py
